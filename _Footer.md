@@ -1,1 +1,0 @@
-If you have any question with this project, be free to contact to me!
